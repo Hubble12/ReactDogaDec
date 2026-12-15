@@ -2,7 +2,7 @@ export default function Footer(){
     return(
         <>
         <p><hr /></p>
-        <h3>Láblác</h3>
+        <h3>Lábléc</h3>
         </>
     )
 }
