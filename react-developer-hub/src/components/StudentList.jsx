@@ -4,16 +4,6 @@ import { students } from "../data/students"
 
 
 export default function StudentList(){
-    const listStudents = students.map(person =>{
-        <StudentCard 
-        name = {person[0].name}
-        className={person[0].className}
-        age = {person[0].age}
-        github={person[0].github}
-        skills={person[0].skills}
-        image="./public/images/profilepic1.png"
-        />
-    })
     return(
         <>
 
